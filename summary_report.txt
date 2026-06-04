@@ -1,0 +1,33 @@
+
+╔══════════════════════════════════════════════════════════════╗
+║           DATA CLEANING & ANALYSIS — SUMMARY REPORT         ║
+║                    E-Commerce Sales 2024                     ║
+╠══════════════════════════════════════════════════════════════╣
+║  DATASET OVERVIEW                                            ║
+║  ─────────────────────────────────────────────────────────  ║
+║  Total Orders (after cleaning)  :   100                    ║
+║  Duplicates Removed             : 1                          ║
+║  Missing Values Treated         : Customer_Rating (4),       ║
+║                                   Customer_Name (1)          ║
+║  Outliers Capped                : 1 (Total_Price)            ║
+╠══════════════════════════════════════════════════════════════╣
+║  KEY METRICS                                                 ║
+║  ─────────────────────────────────────────────────────────  ║
+║  Total Revenue      : ₹   1,781,957                    ║
+║  Avg Order Value    : ₹      17,820                    ║
+║  Best Category      : Electronics                        ║
+║  Best Region        : North                              ║
+║  Avg Customer Rating:  4.27 / 5.0                        ║
+║  Avg Delivery Days  :   4.4 days                         ║
+║  Top Payment Method : Credit Card                        ║
+╠══════════════════════════════════════════════════════════════╣
+║  VISUALIZATIONS GENERATED                                    ║
+║  ─────────────────────────────────────────────────────────  ║
+║  1. dashboard_main.png      — 6-panel main dashboard        ║
+║  2. statistical_analysis.png — Correlation + Boxplots       ║
+║  3. regional_analysis.png   — Regional sales breakdown      ║
+║  4. product_delivery.png    — Top products + Delivery       ║
+╠══════════════════════════════════════════════════════════════╣
+║  CLEANED DATA                                                ║
+║  cleaned_sales_data.csv — Ready for further analysis        ║
+╚══════════════════════════════════════════════════════════════╝
